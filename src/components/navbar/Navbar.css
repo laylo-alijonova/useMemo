@@ -1,0 +1,24 @@
+.cards-wr{
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+.card{
+  border: 1px solid darkblue;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.card h2{
+  text-align: center;
+}
+
+.price{
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  margin-left: 110px;
+}
